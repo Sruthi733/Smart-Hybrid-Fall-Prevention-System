@@ -114,7 +114,6 @@ Connect buzzer and LED
 Configure WiFi/GSM module
 
 2️⃣ Software Setup
-git clone https://github.com/your-username/fall-prevention-system.git
 cd fall-prevention-system
 pip install -r requirements.txt
 
